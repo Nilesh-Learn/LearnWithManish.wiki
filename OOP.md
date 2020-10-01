@@ -1,1 +1,1 @@
-Welcome to the LearnWithManish wiki!
+Class is a blue print to create memory.  
