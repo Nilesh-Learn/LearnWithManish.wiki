@@ -5,4 +5,9 @@ Compiler creates default constructor by default, if any other constructor is not
 
 For parameterized constructor, signature should be different. These constructors are used to enforce required data while creating object. 
 
+Access specifier - > Public, private etc 
+
+Encapsulation: 
+In object-oriented programming (OOP), encapsulation refers to the bundling of data with the methods that operate on that data, or the restricting of direct access to some of an object's components.[1] Encapsulation is used to hide the values or state of a structured data object inside a class,
+
 
