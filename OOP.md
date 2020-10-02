@@ -19,9 +19,9 @@ In object-oriented programming (OOP), encapsulation refers to the bundling of da
 
    a. Association 
 
-   b. Composition 
+   b. Composition -> Child depend on parent. 
 
-   c. Aggregation 
+   c. Aggregation -> Can exist independently.  
 
 
 -----
