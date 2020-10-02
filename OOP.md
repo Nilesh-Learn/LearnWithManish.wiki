@@ -11,3 +11,17 @@ Encapsulation:
 In object-oriented programming (OOP), encapsulation refers to the bundling of data with the methods that operate on that data, or the restricting of direct access to some of an object's components.[1] Encapsulation is used to hide the values or state of a structured data object inside a class,
 
 
+-- Day 2 ----
+
+1. Inheritance 
+2. Polymorphism 
+3. Relationships 
+   a. Association 
+   b. Composition 
+   c. Aggregation 
+
+
+-----
+
+
+
