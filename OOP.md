@@ -16,8 +16,11 @@ In object-oriented programming (OOP), encapsulation refers to the bundling of da
 1. Inheritance 
 2. Polymorphism 
 3. Relationships 
+
    a. Association 
+
    b. Composition 
+
    c. Aggregation 
 
 
