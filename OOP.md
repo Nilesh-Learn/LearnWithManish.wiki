@@ -26,5 +26,6 @@ In object-oriented programming (OOP), encapsulation refers to the bundling of da
 
 -----
 
+Memory allocation 
 
 
