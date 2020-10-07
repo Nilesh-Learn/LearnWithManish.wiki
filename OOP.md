@@ -13,11 +13,11 @@ In object-oriented programming (OOP), encapsulation refers to the bundling of da
 
 -- Day 2 ----
 
-1. Inheritance 
+1. Inheritance. Protected -> Accessible only in derived classes. 
 2. Polymorphism 
 3. Relationships 
 
-   a. Association 
+   a. Association -> 
 
    b. Composition -> Child depend on parent. 
 
