@@ -23,8 +23,12 @@ In object-oriented programming (OOP), encapsulation refers to the bundling of da
 
    c. Aggregation -> Can exist independently.  
 
+--- Day 3 ------
 
 Open Recursion -> this key word, referring to self 
+
+
+
 -----
 
 Memory allocation 
