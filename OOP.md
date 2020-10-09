@@ -27,7 +27,7 @@ In object-oriented programming (OOP), encapsulation refers to the bundling of da
 
 Open Recursion -> this key word, referring to self 
 
-
+SOLID --
 
 -----
 
